@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Box Example</title>
+
+  <style>
+    .box {
+      width: 100px;
+      height: 100px;
+      background-color: coral;
+      position: absolute;
+      top: 50px;
+      left: 100px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box"></div>
+
+</body>
+</html>
